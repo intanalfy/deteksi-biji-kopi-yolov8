@@ -2,7 +2,8 @@
 torch
 torchvision
 ultralytics
-streamlit
+streamlit>=1.40
 opencv-python-headless
 pillow
 pandas
+numpy
